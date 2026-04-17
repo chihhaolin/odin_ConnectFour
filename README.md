@@ -58,7 +58,7 @@ bundle exec rspec --format documentation
 
 ## 開發任務
 本專案的開發流程分為兩大部分：
-- **CLI 核心開發**：詳見 [`docs/design_tasks.md`](./docs/design_tasks.md)。
+- **CLI 核心開發**：詳見 [`docs/design_task0.md`](./docs/design_task0.md)。
 - **Web 網頁擴充**：詳見 [`docs/design_taskW0.md`](./docs/design_taskW0.md)。
 
 ---
