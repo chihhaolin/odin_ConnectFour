@@ -1,0 +1,24 @@
+<h1>Connect Four</h1>
+
+<div id="game-status">
+  目前輪到：<span id="current-player-name"><%= @current_player.name %></span> (<span id="current-token"><%= @current_player.token %></span>)
+</div>
+
+<div class="board" id="board">
+  <% (0..6).each do |col_idx| %>
+    <div class="column" data-col="<%= col_idx %>">
+      <% 5.downto(0).each do |row_idx| %>
+        <div class="cell" id="cell-<%= col_idx %>-<%= row_idx %>"></div>
+      <% end %>
+    </div>
+  <% end %>
+</div>
+
+<div class="controls">
+  <button id="reset-btn">重新開始</button>
+</div>
+
+<div id="game-over-overlay" class="game-over-overlay">
+    <h2 id="winner-text"></h2>
+    <button id="play-again-btn">再玩一局</button>
+</div>
